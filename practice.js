@@ -187,4 +187,35 @@
 
 
 
-//prime numner
+// let student = {
+//     name: "Usama",
+//     age: 22
+// };
+
+// console.log(student.name);
+// console.log(student.age);
+
+// let cart = [
+//     {
+//         name: "iphone",
+//         price: 3000
+//     },
+//     {
+//         name: "handfree",
+//         price: 300
+//     },
+//     {
+//         name: "computer",
+//         price: 5000
+//     },
+    
+// ]
+
+// cart.forEach((p)=>{
+//     console.log("cart  object is ",p)
+// })
+// const totalPrice = cart.reduce((acc, curr)=>{
+//     return acc + curr.price
+// },0)
+
+// console.log(`the total price of all product is ${totalPrice}`)
