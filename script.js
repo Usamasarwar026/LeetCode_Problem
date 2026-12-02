@@ -25,3 +25,13 @@ class User {
 const user = new User("Usama", "usama@example.com");
 
 console.log(user.login());
+
+
+
+const stack = [];
+
+stack.push(10);
+stack.push(20);
+stack.push(30);
+
+console.log(stack.pop()); // 30
